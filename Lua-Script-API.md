@@ -1,3 +1,6 @@
+# VS Code Extension
+[It's highly recommended for you to install it](https://marketplace.visualstudio.com/items?itemName=Paidyy.funkin-script-autocomplete), as it makes everything easier for you to code in LUA as you don't have to memorize the functions.
+
 # Running a script
 There's six types of LUA Scripts you can run:
 * A Stage Script, it will only run if the song's stage has been set to the same as its name, it should have the same name as your stage's .json file and should be located inside mods/stages/

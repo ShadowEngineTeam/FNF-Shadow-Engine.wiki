@@ -2,7 +2,7 @@
 ### playMusic(sound:String, volume:Float = 1, loop:Bool = false)
 * `sound` - File name (Should be located in `mods/music/` or `assets/music/`)
 * `volume` - Optional value, volume percent goes from `0` to `1`. Default value: `1`
-* `volume` - Optional value, if the music should loop indefinitely. Default value: `false`
+* `loop` - Optional value, if the music should loop indefinitely. Default value: `false`
 
 ### playSound(sound:String, volume:Float = 1, ?tag:String)
 * `sound` - File name (Should be located in `mods/sounds/` or `assets/sounds/`)

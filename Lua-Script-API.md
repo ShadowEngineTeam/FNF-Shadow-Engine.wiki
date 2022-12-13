@@ -23,16 +23,13 @@ There's six types of LUA Scripts you can run:
 * [Precaching Stuff](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API:-Precaching-Functions)
 
 # Example Scripts
-* [Template Script with all Callbacks explained](https://raw.githubusercontent.com/ShadowMario/FNF-PsychEngine/main/docs/TemplateScript.lua)
+* [Template Script with all Callbacks explained](https://github.com/ShadowMario/FNF-PsychEngine/blob/main/docs/TemplateScript.lua)
 * [Example of Triggering an Event via Lua - Change Characters on Key Press/Precaching characters](https://cdn.discordapp.com/attachments/866856727621795850/880169101891342366/ChangeCharacterScript.lua)
 * [Tween Example - Boyfriend gets bigger on his turn](https://cdn.discordapp.com/attachments/866856727621795850/880169105087422484/ScaleScript.lua)
 * [Animated Sprite Example - Dad clone behind Dad that bops head on Beat hit](https://cdn.discordapp.com/attachments/866856727621795850/900523260180049940/AnimatedLuaSpriteScript.lua)
 * [Dialogue Script - Drop this file + your dialogue.json in your Song's chart folder!](https://cdn.discordapp.com/attachments/866856727621795850/890335034786062336/script.lua)
-* [Video Example - Cutscene on Bopeebo (Story Mode)](https://cdn.discordapp.com/attachments/840678333602857040/888568130283139082/bopeeboTestVideo.zip)
-* [Example of a Custom Event - Opponent Fade](https://cdn.discordapp.com/attachments/840678333602857040/888568125413552168/CustomEvent.zip)
+* Video Example - Cutscene on Bopeebo (Story Mode) - LINK BROKEN/TO BE FIXED
+* Example of a Custom Event - Opponent Fade - LINK BROKEN/TO BE FIXED
 * [Example of a Custom Note Type - Instakill Note](https://cdn.discordapp.com/attachments/866856727621795850/903863842763841556/Instakill_Note.zip)
 * [Custom Stage Examples - Recreations of Base Game's Stages in LUA](https://drive.google.com/file/d/1BRfDxMsImUYedF4wTRn0Y3HYU_hv7zrF/view?usp=share_link)
 * [Usage of setPropertyFromClass - Game Over Modifications](https://drive.google.com/file/d/17oQb3rRcnhrb8E97YWNgkx7TklsLwx7j/view?usp=share_link)
-
-FOR MORE ADVANCED USERS:
-* [Play with your Mouse instead of Arrow Keys](https://cdn.discordapp.com/attachments/840678333602857040/888568120728502272/script.lua)

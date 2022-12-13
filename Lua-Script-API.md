@@ -32,7 +32,7 @@ There's six types of LUA Scripts you can run:
 * [Example of a Custom Event - Opponent Fade](https://cdn.discordapp.com/attachments/840678333602857040/888568125413552168/CustomEvent.zip)
 * [Example of a Custom Note Type - Instakill Note](https://cdn.discordapp.com/attachments/866856727621795850/903863842763841556/Instakill_Note.zip)
 * [Custom Stage Examples - Recreations of Base Game's Stages in LUA](https://drive.google.com/file/d/1BRfDxMsImUYedF4wTRn0Y3HYU_hv7zrF/view?usp=share_link)
-* [setPropertyFromClass - Changing Game Over Sprites/Sounds](https://cdn.discordapp.com/attachments/889357899015540736/901470021652447233/script.lua)
+* [Usage of setPropertyFromClass - Game Over Modifications)[https://drive.google.com/file/d/17oQb3rRcnhrb8E97YWNgkx7TklsLwx7j/view?usp=share_link]
 
 FOR MORE ADVANCED USERS:
 * [Play with your Mouse instead of Arrow Keys](https://cdn.discordapp.com/attachments/840678333602857040/888568120728502272/script.lua)

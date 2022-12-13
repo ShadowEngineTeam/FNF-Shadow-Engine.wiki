@@ -32,4 +32,4 @@ There's six types of LUA Scripts you can run:
 * Example of a Custom Event - Opponent Fade - LINK BROKEN/TO BE FIXED
 * [Example of a Custom Note Type - Instakill Note](https://cdn.discordapp.com/attachments/866856727621795850/903863842763841556/Instakill_Note.zip)
 * [Custom Stage Examples - Recreations of Base Game's Stages in LUA](https://drive.google.com/file/d/1BRfDxMsImUYedF4wTRn0Y3HYU_hv7zrF/view?usp=share_link)
-* [Usage of setPropertyFromClass - Game Over Modifications](https://drive.google.com/file/d/17oQb3rRcnhrb8E97YWNgkx7TklsLwx7j/view?usp=share_link)
+* [Usage of setPropertyFromClass - Game Over Modifications](https://pastebin.com/TXaJXvYv)

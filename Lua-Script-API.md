@@ -1,9 +1,7 @@
 # VS Code Extension
 [It's highly recommended for you to install it](https://marketplace.visualstudio.com/items?itemName=Paidyy.funkin-script-autocomplete), as it makes everything easier for you to code in LUA as you don't have to memorize the functions.
 
-Made by Held_der_Zeit with DotZZ's Lua Script API, huge props to them (We are not associated).
-
-DotZZ's API: https://gamebanana.com/tuts/15333
+Made by Held_der_Zeit with [DotZZ's Lua Script API](https://gamebanana.com/tuts/15333), huge props to them (We are not associated).
 
 # Running a script
 There's six types of LUA Scripts you can run:

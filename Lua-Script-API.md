@@ -28,7 +28,7 @@ There's six types of LUA Scripts you can run:
 * [Tween Example - Boyfriend gets bigger on his turn](https://cdn.discordapp.com/attachments/866856727621795850/880169105087422484/ScaleScript.lua)
 * [Animated Sprite Example - Dad clone behind Dad that bops head on Beat hit](https://cdn.discordapp.com/attachments/866856727621795850/900523260180049940/AnimatedLuaSpriteScript.lua)
 * [Dialogue Script - Drop this file + your dialogue.json in your Song's chart folder!](https://cdn.discordapp.com/attachments/866856727621795850/890335034786062336/script.lua)
-* Video Example - Cutscene on Bopeebo (Story Mode) - LINK BROKEN/TO BE FIXED
+* [Video/Dialogue Example - Video and Dialogue on Bopeebo (Story Mode)](https://drive.google.com/file/d/1o6B9Vq00a8Jo8-PtSqSo6_3PSbT5HhXg/view?usp=share_link)
 * Example of a Custom Event - Opponent Fade - LINK BROKEN/TO BE FIXED
 * [Example of a Custom Note Type - Instakill Note](https://cdn.discordapp.com/attachments/866856727621795850/903863842763841556/Instakill_Note.zip)
 * [Custom Stage Examples - Recreations of Base Game's Stages in LUA](https://drive.google.com/file/d/1BRfDxMsImUYedF4wTRn0Y3HYU_hv7zrF/view?usp=share_link)

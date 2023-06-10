@@ -1,6 +1,9 @@
 Welcome to the Psych Engine Official Wiki!
 
 # Frequently Asked Questions
+### Q: "I'm trying to compile the game, but it keeps failing!"
+A: Try changing the version of your libraries/downloading an older version of Haxe, [click here to see versions that are confirmed to work.](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Libraries-versions)
+
 ### Q: "I'm using the Downloaded Build, the Engine can't find an specific file!"
 A: Make sure you've put the file inside `mods/`, not `assets/`
 

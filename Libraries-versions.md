@@ -9,7 +9,6 @@ Those are the versions of my libraries, if you're struggling to get it to compil
 - flixel: 5.2.2
 - hscript: 2.5.0
 - hxCodec: git, to install, use: `haxelib git hxCodec https://github.com/polybiusproxy/hxCodec.git`
-- lime-samples: 7.0.0
 - lime: 8.0.1
 - linc_luajit: git, to install, use: `haxelib git linc_luajit https://github.com/superpowers04/linc_luajit.git`
 - openfl: 9.2.1

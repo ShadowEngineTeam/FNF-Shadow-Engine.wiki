@@ -4,8 +4,6 @@ Those are the versions of my libraries, if you're struggling to get it to compil
 
 - discord_rpc: git, to install, use: `haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc.git`
 - flixel-addons: 3.0.2
-- flixel-demos: 2.9.0
-- flixel-templates: 2.6.6
 - flixel-tools: 1.5.1
 - flixel-ui: 2.5.0
 - flixel: 5.2.2

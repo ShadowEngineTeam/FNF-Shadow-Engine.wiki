@@ -4,8 +4,8 @@ The experimental branch (0.7) changed a LOT of things about how the game works, 
 
 - Change `getPropertyFromClass('ClientPrefs', 'variableNameHere')` to `getPropertyFromClass('backend.ClientPrefs', 'data.variableNameHere')`
 - Change `setPropertyFromClass('ClientPrefs', 'variableNameHere', value)` to `setPropertyFromClass('backend.ClientPrefs', 'data.variableNameHere', value)`
-- `camFollowPos` has been removed, instead, use `camGame.scroll`, for example: `getProperty('camGame.scroll.x')`
-- callOnLuas has been found to be lagging a LOT, so you will unfortunately have to change it like this: `callOnLuas("callbackNameHere", {})` to `callOnLuas("callbackNameHere", {}, _, {scriptName})`
+- `camFollowPos` has been removed, instead, use `camGame.scroll`, for example: `getProperty('camGame.scrol
+l.x')`
 
 - All Note Splash variables got replaced from notes, check out the new ones:
 1. `noteSplashData.disabled`, setting to true won't spawn a note splash

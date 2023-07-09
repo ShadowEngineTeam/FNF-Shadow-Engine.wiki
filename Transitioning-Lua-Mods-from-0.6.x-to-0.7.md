@@ -14,7 +14,7 @@ The experimental branch (0.7) changed a LOT of things about how the game works, 
 
 - `camFollowPos` has been removed, instead, use `camGame.scroll`, for example: `getProperty('camGame.scroll.x')`
 
-Note: You will have to change the values! If its `camGame.scroll.x`, add a `+ (screenWidth * -0.5)` to the value, if its `camGame.scroll.y`, add a `+ (screenHeight * -0.5)` to the value
+Note: You will have to change the values! If its `camGame.scroll.x`, add a `-(screenWidth / 2)` to the value, if its `camGame.scroll.y`, add a `-(screenHeight / 2)` to the value
 
 ---
 

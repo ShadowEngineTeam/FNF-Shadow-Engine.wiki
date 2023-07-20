@@ -10,6 +10,8 @@ The experimental branch (0.7) changed a LOT of things about how the game works, 
 
 - Change `setPropertyFromClass('ClientPrefs', 'variableNameHere', value)` to `setPropertyFromClass('backend.ClientPrefs', 'data.variableNameHere', value)`
 
+If you're trying to fix Game Over character/sounds breaking, change the class to `substates.GameOverSubstate`
+
 ---
 
 - `camFollowPos` has been removed, instead, use `camGame.scroll`, for example: `getProperty('camGame.scroll.x')`

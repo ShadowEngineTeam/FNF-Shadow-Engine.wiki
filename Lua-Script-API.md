@@ -23,13 +23,21 @@ There's six types of LUA Scripts you can run:
 * [Precaching Stuff](https://github.com/ShadowMario/FNF-PsychEngine/wiki/Lua-Script-API:-Precaching-Functions)
 
 # Example Scripts
+### Important:
 * [Template Script with all Callbacks explained](https://github.com/ShadowMario/FNF-PsychEngine/blob/main/docs/TemplateScript.lua)
-* [Example of Triggering an Event via Lua - Change Characters on Key Press/Precaching characters](https://cdn.discordapp.com/attachments/866856727621795850/880169101891342366/ChangeCharacterScript.lua)
-* [Tween Example - Boyfriend gets bigger on his turn](https://cdn.discordapp.com/attachments/866856727621795850/880169105087422484/ScaleScript.lua)
-* [Animated Sprite Example - Dad clone behind Dad that bops head on Beat hit](https://cdn.discordapp.com/attachments/866856727621795850/900523260180049940/AnimatedLuaSpriteScript.lua)
-* [Dialogue Script - Drop this file + your dialogue.json in your Song's chart folder!](https://cdn.discordapp.com/attachments/866856727621795850/890335034786062336/script.lua)
+
+### Cutscenes Examples:
 * [Video/Dialogue Example - Video and Dialogue on Bopeebo (Story Mode)](https://drive.google.com/file/d/1o6B9Vq00a8Jo8-PtSqSo6_3PSbT5HhXg/view?usp=share_link)
-* Example of a Custom Event - Opponent Fade - LINK BROKEN/TO BE FIXED
-* [Example of a Custom Note Type - Instakill Note](https://cdn.discordapp.com/attachments/866856727621795850/903863842763841556/Instakill_Note.zip)
+* [Drag 'n' Drop Dialogue Script (Story Mode) - Put it inside your chart's folder](https://drive.google.com/file/d/15SMMmz5xpNompGne6S7GgEjfqEOu48xx/view?usp=sharing)
+
+### Note Types and Events:
+* [Example of a Custom Event - Opponent Fade](https://drive.google.com/file/d/1ysrKh-C7u9hb-uF2HUDs2fo8ch1QszPe/view?usp=sharing)
+* [Example of a Custom Note Type TXT - Put it in "custom_notetypes/Orange Note.txt"](https://pastebin.com/raw/Uh3gs2db)
+
+### Stages:
 * [Custom Stage Examples - Recreations of Base Game's Stages in LUA](https://drive.google.com/file/d/1BRfDxMsImUYedF4wTRn0Y3HYU_hv7zrF/view?usp=share_link)
+
+### Others:
+* [Tween Example - Boyfriend gets bigger on his turn](https://pastebin.com/raw/qtNwJ3vu)
+* [Animated Sprite Example - Dad clone behind Dad that only bops his head](https://pastebin.com/raw/QcB5zXYx)
 * [Usage of setPropertyFromClass - Game Over Modifications](https://pastebin.com/raw/0bGRzRzA)

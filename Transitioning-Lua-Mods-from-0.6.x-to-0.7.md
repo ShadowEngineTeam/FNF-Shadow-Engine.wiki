@@ -1,6 +1,6 @@
 THIS PAGE IS A WORK IN PROGRESS
-
-The experimental branch (0.7) changed a LOT of things about how the game works, and so, it just so happened to break a lot of things in mods that depended on class and variable naming.
+0.7 changed a LOT of things about how the game works, and so, it just so happened to break a lot of things in mods that depended on class and variable naming.
+Here's some small changes that might be able to fix your issues:
 
 ---
 

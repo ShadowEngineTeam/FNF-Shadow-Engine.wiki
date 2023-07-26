@@ -7,7 +7,7 @@ Those are the versions of my libraries, if you're struggling to get it to compil
 - flixel-tools: 1.5.1
 - flixel-ui: 2.5.0
 - flixel: 5.2.2
-- hscript: 2.5.0
+- SScript: 3.0.2
 - tjson: 1.4.0
 - hxCodec: git, to install, use: `haxelib git hxCodec https://github.com/polybiusproxy/hxCodec.git`
 - lime: 8.0.1

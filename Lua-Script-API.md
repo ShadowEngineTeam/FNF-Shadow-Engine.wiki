@@ -24,7 +24,8 @@ There's six types of LUA Scripts you can run:
 
 # Example Scripts
 ### Important:
-* ~~Template Script with all Callbacks explained~~ Now's already included inside `mods/modTemplate.zip` of your Psych Engine build
+* [Template Script with all Callbacks explained](https://github.com/ShadowMario/FNF-PsychEngine/blob/main/docs/TemplateScript.lua)
+* ~~Template Mod Folder~~ Now's already included inside `mods/modTemplate.zip` of your Psych Engine build
 
 ### Cutscenes Examples:
 * [Video/Dialogue Example - Video and Dialogue on Bopeebo (Story Mode)](https://drive.google.com/file/d/1o6B9Vq00a8Jo8-PtSqSo6_3PSbT5HhXg/view?usp=share_link)

@@ -34,7 +34,7 @@ Set the current song's score to `value` and recalculates rating
 ### addMisses(value:Int = 0)
 Adds `value` to the current song's misses total and recalculates rating
 
-### setScore(value:Int = 0)
+### setMisses(value:Int = 0)
 Set the current song's misses total to `value` and recalculates rating
 
 ### addHits(value:Int = 0)

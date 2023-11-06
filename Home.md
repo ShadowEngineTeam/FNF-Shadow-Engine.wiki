@@ -34,9 +34,14 @@ Shadow Mario::shadowmario::Main Programmer of Psych Engine::https://ko-fi.com/sh
 BBPanzu::bb-panzu::Assistant Programmer of Psych Engine::https://twitter.com/bbsub3::FFDD33
 ```
 
-### Q: "How can i add Custom Achievements/Awards?"
+### Q: "How can I add Custom Achievements/Awards?"
 A: [Copy this text and paste it in `YourModFolder/data/achievements.json`](https://pastebin.com/raw/3pJKDX6v)
 You can drop your achievement images in `YourModFolder/images/achievements/`, be sure to read the readme file inside it if you extracted the Mod Template zip.
+Note: This is not implemented on public versions of Psych Engine yet, only on the experimental branch.
+
+### Q: "How can I add Settings to my Mod?"
+A: [Copy this text and paste it in `YourModFolder/data/settingsjson`](https://pastebin.com/raw/EMu20Fyx)
+Note: This is not implemented on public versions of Psych Engine yet, only on the experimental branch.
 
 ## TEXTURE ATLAS HELP:
 [Read about it here.](https://github.com/Smokey555/Flixel-TextureAtlas/blob/main/README.md)

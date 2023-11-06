@@ -37,10 +37,12 @@ BBPanzu::bb-panzu::Assistant Programmer of Psych Engine::https://twitter.com/bbs
 ### Q: "How can I add Custom Achievements/Awards?"
 A: [Copy this text and paste it in `YourModFolder/data/achievements.json`](https://pastebin.com/raw/3pJKDX6v)
 You can drop your achievement images in `YourModFolder/images/achievements/`, be sure to read the readme file inside it if you extracted the Mod Template zip.
+
 Note: This is not implemented on public versions of Psych Engine yet, only on the experimental branch.
 
 ### Q: "How can I add Settings to my Mod?"
 A: [Copy this text and paste it in `YourModFolder/data/settingsjson`](https://pastebin.com/raw/EMu20Fyx)
+
 Note: This is not implemented on public versions of Psych Engine yet, only on the experimental branch.
 
 ## TEXTURE ATLAS HELP:

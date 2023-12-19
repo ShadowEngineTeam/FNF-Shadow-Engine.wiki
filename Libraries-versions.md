@@ -16,4 +16,4 @@ Those are the versions of my downloaded libraries, if you're struggling to get i
 - tjson: 1.4.0
 
 If you want to install a specific version of Haxe's default libraries (like Flixel for example), use `haxelib set library version`, here's an example:
-`haxelib set flixel 5.2.2`
+`haxelib set flixel 5.5.0`

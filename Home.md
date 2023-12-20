@@ -41,7 +41,7 @@ You can drop your achievement images in `YourModFolder/images/achievements/`, be
 Note: This is not implemented on public versions of Psych Engine yet, only on the experimental branch.
 
 ### Q: "How can I add Settings to my Mod?"
-A: [Copy this text and paste it in `YourModFolder/data/settingsjson`](https://pastebin.com/raw/EMu20Fyx)
+A: [Copy this text and paste it in `YourModFolder/data/settings.json`](https://pastebin.com/raw/EMu20Fyx)
 
 Note: This is not implemented on public versions of Psych Engine yet, only on the experimental branch.
 

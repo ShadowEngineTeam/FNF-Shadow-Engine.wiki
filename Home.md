@@ -46,5 +46,5 @@ A: [Copy this text and paste it in `YourModFolder/data/settings.json`](https://p
 Note: This is not implemented on public versions of Psych Engine yet, only on the experimental branch.
 
 ## TEXTURE ATLAS HELP:
-[Read about it here.](https://github.com/Smokey555/Flixel-TextureAtlas/blob/main/README.md)
+[Read about it at the bottom of this page.](https://lib.haxe.org/p/flxanimate/)
 

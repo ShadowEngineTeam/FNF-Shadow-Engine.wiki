@@ -8,6 +8,7 @@ Those are the versions of my downloaded libraries, if you're struggling to get i
 - flixel-ui: 2.5.0
 - flxanimate: git, to install use: `haxelib git flxanimate https://github.com/ShadowMario/flxanimate dev`
 - hxCodec: git, to install, use: `haxelib git hxCodec https://github.com/polybiusproxy/hxCodec.git`
+- hxcpp-debug-server: 1.2.4
 - hxdiscord_rpc: git, to install, use: `haxelib git hxdiscord_rpc https://github.com/MAJigsaw77/hxdiscord_rpc.git`
 - lime: 8.0.1
 - linc_luajit: git, to install, use: `haxelib git linc_luajit https://github.com/superpowers04/linc_luajit.git`

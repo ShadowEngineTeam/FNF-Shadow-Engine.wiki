@@ -1,3 +1,6 @@
+# Moved
+The Lua Script API is currently being moved.
+
 # VS Code Extension
 [It's highly recommended for you to install it](https://gamebanana.com/tools/10716), as it makes everything easier for you to code in LUA as you don't have to memorize the functions.
 

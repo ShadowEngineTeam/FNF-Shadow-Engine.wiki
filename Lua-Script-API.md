@@ -1,2 +1,1 @@
-# Moved
-The Lua Script API is currently being moved.
+[This page was moved, click here.](https://shadowmario.github.io/psychengine.lua/)

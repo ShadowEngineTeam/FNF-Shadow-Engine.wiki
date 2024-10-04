@@ -15,7 +15,7 @@ If you're trying to fix Game Over character/sounds breaking, change the class to
 
 ---
 ### camFollowPos
-- `camFollowPos` has been removed, instead, use `setCameraScroll(x, y)`, and `getCameraScrollX()`/`getCameraScrollY()`
+- `camFollowPos` has been removed, instead, use `setCameraScroll(x, y)` or `addCameraScroll(x, y)`, and `getCameraScrollX()`/`getCameraScrollY()`
 
 ---
 ### Note Splash Data

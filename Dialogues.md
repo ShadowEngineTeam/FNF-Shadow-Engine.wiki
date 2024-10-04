@@ -35,7 +35,7 @@ Fill the fields as you wish, then save the dialogue.json file it generates in th
 
 # Playing your Dialogue (on LUA/Downloaded Build)
 
-[Click here to download this script (drop it in your Song's charts folder).](https://cdn.discordapp.com/attachments/866856727621795850/890335034786062336/script.lua)
+[Click here to download this script (drop it in your Song's charts folder).](https://drive.google.com/file/d/15SMMmz5xpNompGne6S7GgEjfqEOu48xx)
 
 # Playing your Dialogue (on Source Code)
 

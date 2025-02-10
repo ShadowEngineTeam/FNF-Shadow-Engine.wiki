@@ -5,7 +5,7 @@ Those are the versions of my downloaded libraries, if you're struggling to get i
 - flixel: 5.6.1
 - flixel-addons: 3.2.2
 - flixel-tools: 1.5.1
-- hxvlc: 1.9.2
+- hxvlc: 2.0.1
 - lime: 8.1.2
 - openfl: 9.3.3
 - tjson: 1.4.0

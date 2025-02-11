@@ -1,7 +1,7 @@
 # Files Required
 You're going to need your character's .png and .xml files, they must have the same file name.
 
-Although that's optional, you will also need your character's health icon, it must be a **300x150** .PNG file!
+Although that's optional, you will also need your character's health icon, it's recommended for it to be a **300x150** .PNG file (Normal and Defeat icons **150x150** each)!
 
 Put the character .png/.xml files inside `mods/images/characters/` and put the health icon inside `mods/images/icons/`.
 

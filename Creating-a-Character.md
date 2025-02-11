@@ -36,14 +36,6 @@ Once you're done with it, go to the Character tab and press the "Save Character"
 
 Save your character file in `mods/characters/`
 
-# Making the character show up on Chart Editor
-
-Go to `assets/data/` and open characterList.txt
-
-Type in your character name and save:
-
-![](https://i.imgur.com/T7FyxGw.png)
-
 # Final Result
 
 Open Chart Editor and set the Boyfriend/Opponent as your new character, if everything was done correctly it should be working just fine.

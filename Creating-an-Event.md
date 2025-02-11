@@ -3,9 +3,9 @@ The easiest way to do this is by editing my [Example Event script](https://drive
 _______________________
 # On the Source Code
 ## Adding it to Chart Editor
-**1.** Open ChartingState.hx and around Line 50 you will see the `eventStuff` array.
+**1.** Open states/editors/ChartingState.hx and around Line 70 you will see the `defaultEvents` array.
 
-![](https://user-images.githubusercontent.com/44785097/127798468-47d51a1c-ce0c-4d89-9ad9-405cf5f7254f.png)
+![image](https://github.com/user-attachments/assets/4b2dc450-34f9-4647-a178-652b6acfbd8f)
 
 **2.** Add your new Event's name and description to it.
 _________________________

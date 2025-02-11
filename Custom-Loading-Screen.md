@@ -1,4 +1,4 @@
-**Note:** These instructions are exclusively to downloaded builds, as it only works in the Mod Folder of the current loaded Mod.
+**Note:** These instructions are exclusively to 1.0.3+ downloaded builds, as it only works in the Mod Folder of the current loaded Mod.
 
 The Loading Screen file is very simplistic compared to a PlayState script, and supports only HScript due to Lua taking too long to initialize.
 

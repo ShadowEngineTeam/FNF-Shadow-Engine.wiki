@@ -23,7 +23,7 @@ A: You simply don't, it's removed from the Engine.
 A: You simply don't, it's removed from the Engine.
 
 ### Q: "How can I add Settings to our Mod?"
-A: [Copy this text and paste it in `YourModFolder/data/settings.json`](https://pastebin.com/raw/EMu20Fyx)
+A: [Copy this text and paste it in `YourModFolder/data/settings.json`](https://pastebinp.com/raw/EMu20Fyx)
 
 ## TEXTURE ATLAS HELP:
 [Read about it at this page.](https://github.com/MaybeMaru/flixel-animate/blob/main/README.md)

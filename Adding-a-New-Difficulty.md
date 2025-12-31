@@ -31,7 +31,7 @@ So... add your new difficulty to it, like this.
 # Files needed
 
 You will need the difficulty image for the Story mode menu, and you're also gonna have to do the Crazy difficulty chart to all songs.
-Here's my Crazy difficulty image for an example:
+Here's our Crazy difficulty image for an example:
 
 ![](https://i.imgur.com/mvaseyY.png)
 

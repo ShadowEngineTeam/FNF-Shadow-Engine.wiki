@@ -14,7 +14,7 @@ This is what you should be seeing when you open the Character Editor:
 
 ![](https://i.imgur.com/tR05EMP.png)
 
-First off of all, this is very important, you have to check/uncheck the box saying if your character is Playable or not, in my case i will be doing a playable character.
+First off of all, this is very important, you have to check/uncheck the box saying if your character is Playable or not, in our case i will be doing a playable character.
 
 ![](https://i.imgur.com/9hc8TQg.png)
 
@@ -24,7 +24,7 @@ Now just type the character image and health icon name and press the "Reload ima
 
 Once loaded, you now have to adjust the character's position to whatever you prefer.
 
-In my case, those were my settings:
+In our case, those were our settings:
 
 ![](https://i.imgur.com/NbK8ezF.png)
 

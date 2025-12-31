@@ -10,7 +10,7 @@ A: [Read this.](https://github.com/FNF-SE/FNF-Shadow-Engine/wiki/Creating-a-Char
 ### Q: "Where do I save Menu Characters? Where do I save Weeks?"
 A: [Read about it here.](https://github.com/FNF-SE/FNF-Shadow-Engine/wiki/Adding-a-New-Week)
 
-### Q: "Where do I save Dialogue Portraits? Where do I save my custom Dialogue? And how do I make the dialogue play on a Song??"
+### Q: "Where do I save Dialogue Portraits? Where do I save our custom Dialogue? And how do I make the dialogue play on a Song??"
 A: [Read about it here.](https://github.com/FNF-SE/FNF-Shadow-Engine/wiki/Dialogues)
 
 ### Q: "How can I create a Custom Event?"
@@ -22,7 +22,7 @@ A: You simply don't, it's removed from the Engine.
 ### Q: "How can I add Custom Achievements/Awards?"
 A: You simply don't, it's removed from the Engine.
 
-### Q: "How can I add Settings to my Mod?"
+### Q: "How can I add Settings to our Mod?"
 A: [Copy this text and paste it in `YourModFolder/data/settings.json`](https://pastebin.com/raw/EMu20Fyx)
 
 ## TEXTURE ATLAS HELP:

@@ -22,7 +22,7 @@ A: You simply don't, it's removed from the Engine.
 ### Q: "How can I add Custom Achievements/Awards?"
 A: You simply don't, it's removed from the Engine.
 
-### Q: "How can I add Settings to our Mod?"
+### Q: "How can I add Settings to my Mod?"
 A: [Copy this text and paste it in `YourModFolder/data/settings.json`](https://pastebinp.com/raw/EMu20Fyx)
 
 ## TEXTURE ATLAS HELP:

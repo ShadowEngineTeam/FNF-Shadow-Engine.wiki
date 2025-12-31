@@ -1,1 +1,1 @@
-[This page was moved, click here.](https://fnf-se.github.io/luaapi/)
+[This page was moved, click here.](https://fnf-se.github.io/LuaAPI/)

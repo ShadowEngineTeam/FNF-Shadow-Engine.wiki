@@ -1,1 +1,1 @@
-[This page was moved, click here.](https://shadowmario.github.io/psychengine.lua/)
+[This page was moved, click here.](https://fnfse.github.io/luaapi/)

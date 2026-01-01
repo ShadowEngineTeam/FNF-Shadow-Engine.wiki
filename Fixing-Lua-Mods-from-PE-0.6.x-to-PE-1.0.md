@@ -1,5 +1,8 @@
+> [!NOTE]
+> Although SE has some PE 0.6.x compatibility, it is still recommended to do so.
+
 ## Introduction
-Since 0.7, a LOT of things have been changed on the Source code structure, which ends up breaking many older mods due to nomenclature, this caused a lot of controversy but it's undeniably for the best, as the Source Code is much better organized right now.
+Since PE 0.7, a LOT of things have been changed on the Source code structure, which ends up breaking many older mods due to nomenclature, this caused a lot of controversy but it's undeniably for the best, as the Source Code is much better organized right now.
 
 With these small changes, you might be able to fix your issues:
 

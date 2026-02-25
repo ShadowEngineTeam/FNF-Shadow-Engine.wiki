@@ -6,7 +6,7 @@ To resolve this, you can manually set or change the `ANGLE_DEFAULT_PLATFORM` env
 
 our ANGLE builds currently supports six backends:
 
-- `vulkan` (default on most non-Apple platforms)
+- `vulkan` (default on non-Apple platforms)
 - `metal` (default on Apple platforms)
 - `gles` (fallback if Vulkan fails to initialize)
 - `gl`

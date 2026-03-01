@@ -34,7 +34,7 @@ So we providing step by step instructions for that:
 <img width="618" height="585" alt="img2" src="https://github.com/user-attachments/assets/ec1f9cfd-4cb3-4870-9ded-cad1c804b691" />
 <img width="653" height="165" alt="img1" src="https://github.com/user-attachments/assets/060c517a-79b9-4680-86c8-4fe163fe3dbc" />
 
-<br>If your issue still didn't resolve try using [our build of Mesa3D instead of ANGLE](https://github.com/ShadowEngineTeam/build-mesa-widnows/releases/latest).
+<br>If your issue still didn't resolve try using [our build of Mesa3D instead of ANGLE](https://github.com/ShadowEngineTeam/build-mesa-windows/releases/latest).
 
 </details>
 

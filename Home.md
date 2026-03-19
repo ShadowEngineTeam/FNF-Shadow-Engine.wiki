@@ -21,9 +21,9 @@ A: Create a credits.txt and put it in the `mods/data/` or `mods/My-Mod/data` fol
 
 `name::iconname::description::link::colorHex`
 
-for a title, just have the name
+For a title, just have the name
 
-EX:
+Example:
 
 ```
 Main Credits

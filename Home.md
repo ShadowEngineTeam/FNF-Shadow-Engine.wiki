@@ -17,7 +17,19 @@ A: [Read about it here.](https://github.com/FNF-SE/FNF-Shadow-Engine/wiki/Dialog
 A: [Read this.](https://github.com/FNF-SE/FNF-Shadow-Engine/wiki/Creating-an-Event)
 
 ### Q: "How can I create a Custom Credits?"
-A: You simply don't, it's removed from the Engine.
+A: Create a credits.txt and put it in the `mods/data/` or `mods/My-Mod/data` folder, each line should look like this
+
+`name::iconname::description::link::colorHex`
+
+for a title, just have the name
+
+EX:
+
+```
+Main Credits
+Homura::homura::Main Programmer and Author of Shadow Engine::https://www.youtube.com/@HomuHomu833::FFFFFF
+Karim Akra::karim::Lead Programmer and Co-Owner of Shadow Engine::https://www.youtube.com/@Karim-Akra::FFFFFF
+```
 
 ### Q: "How can I add Custom Achievements/Awards?"
 A: You simply don't, it's removed from the Engine.

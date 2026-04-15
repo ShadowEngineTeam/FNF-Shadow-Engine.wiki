@@ -12,6 +12,7 @@ our ANGLE builds currently supports six backends:
 - `gl`
 - `d3d11` (Windows only)
 - `d3d9` (Windows only)
+- `swiftshader` (Windows and Linux only)
 
 You can manually select a backend on each platform as follows:
 

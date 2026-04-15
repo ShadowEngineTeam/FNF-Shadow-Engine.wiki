@@ -4,7 +4,7 @@ This usually happens because older GPUs either do not properly support the backe
 
 To resolve this, you can manually set or change the `ANGLE_DEFAULT_PLATFORM` environment variable to force a different rendering backend.
 
-our ANGLE builds currently supports six backends:
+our ANGLE builds currently supports seven backends:
 
 - `vulkan` (default on non-Apple platforms)
 - `metal` (default on Apple platforms)

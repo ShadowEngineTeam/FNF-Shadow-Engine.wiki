@@ -1,18 +1,18 @@
 Some older hardware (generally pre-2016) may encounter issues when launching the game, including the infamous "Null Object Reference" error.
 
-This usually happens because older GPUs either do not properly support the backend or behave unpredictably with it through ANGLE.
+This usually happens because older GPUs either do not properly support the backend or behave unpredictably.
 
-To resolve this, you can manually set or change the `ANGLE_DEFAULT_PLATFORM` environment variable to force a different rendering backend.
+To resolve this, you can manually set or change the `LIME_BGFX_PLATFORM` environment variable to force a different rendering backend.
 
 our ANGLE builds currently supports seven backends:
 
 - `vulkan` (default on non-Apple platforms)
 - `metal` (default on Apple platforms)
-- `gles` (fallback if Vulkan fails to initialize)
-- `gl`
+- `opengl` (Desktop only)
+- `opengles` (Mobile only)
 - `d3d11` (Windows only)
-- `d3d9` (Windows only)
-- `swiftshader` (Windows and Linux only)
+- `d3d12` (Windows only)
+- `software`
 
 You can manually select a backend on each platform as follows:
 
@@ -39,10 +39,10 @@ So we providing step by step instructions for that:
 
 **Linux:**
 ```bash
-export ANGLE_DEFAULT_PLATFORM=(backend)
+export LIME_BGFX_PLATFORM=(backend)
 ```
 
 **macOS:**
 ```zsh
-launchctl setenv ANGLE_DEFAULT_PLATFORM (backend)
+launchctl setenv LIME_BGFX_PLATFORM (backend)
 ```

@@ -8,8 +8,8 @@ BGFX currently supports seven backends:
 
 - `vulkan` (default on non-Apple platforms)
 - `metal` (default on Apple platforms)
-- `opengl` (Desktop only)
-- `opengles` (Mobile only)
+- `opengl` (non-Apple platforms only)
+- `opengles` (non-Apple platforms only)
 - `d3d11` (Windows only)
 - `d3d12` (Windows only)
 - `software`

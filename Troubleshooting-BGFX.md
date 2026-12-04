@@ -1,48 +1,52 @@
-Some older hardware (generally pre-2016) may encounter issues when launching the game, including the infamous "Null Object Reference" error.
+Some older hardware (generally pre-2016) may encounter issues when launching the game, such as a renderer error or a crash on startup.
 
 This usually happens because older GPUs either do not properly support the backend or behave unpredictably.
 
-To resolve this, you can manually set or change the `LIME_BGFX_PLATFORM` environment variable to force a different rendering backend.
+To resolve this, you can set the `SDL_LIME_BGFX_RENDERER` environment variable to force a different rendering backend. It can also be a comma separated list (e.g. `opengl,software`), which is tried in order until one starts.
 
-BGFX currently supports seven backends:
+These backends can be used:
 
-- `vulkan` (default on non-Apple platforms)
-- `metal` (default on Apple platforms)
+- `d3d11` (Windows only, default on Windows)
+- `d3d12` (Windows only)
+- `vulkan` (non-Apple platforms only, default on Linux and Android)
+- `metal` (Apple platforms only, default there)
 - `opengl` (non-Apple platforms only)
 - `opengles` (non-Apple platforms only)
-- `d3d11` (Windows only)
-- `d3d12` (Windows only)
-- `software`
+- `software` (non-Apple platforms only; renders WARP on Windows, then a CPU Vulkan or OpenGL driver)
+
+Without the variable, the game tries the default first, then `opengl`, `opengles` and `software`.
 
 You can manually select a backend on each platform as follows:
 
 <details>
 <summary><strong>Windows</strong></summary>
 
-In Windows, we set a Environment Variable through the System Properties.
-
-So we providing step by step instructions for that:
+On Windows, the variable is set through System Properties:
 
 1. Press `Win + R` or go to the Start menu, type `sysdm.cpl`, and press Enter to open System Properties.
 
-2. In the System Properties window, navigate to the "Advanced" tab and click on the "Environment Variables..." button.,
+<img width="412" height="468" alt="image" src="https://github.com/user-attachments/assets/b48d4f11-aa25-4b8d-bc9f-8587948b80fd" />
 
-<img width="412" height="468" alt="img4" src="https://github.com/user-attachments/assets/3116a581-cdb0-4f26-bebd-3070b6a3eb0f" />
-<img width="412" height="468" alt="img3" src="https://github.com/user-attachments/assets/bc2e40a4-57cd-4975-b78d-2f07f70efc54" />
+2. In the System Properties window, go to the "Advanced" tab and click the "Environment Variables..." button.
 
-3. In the Environment Variables window, click "New" under "User variables" to create a new variable called `LIME_BGFX_PLATFORM` and set its value to one of the backends you want to use (e.g., `d3d11`, `opengl`) and Click to OK button to save.
+<img width="412" height="468" alt="image" src="https://github.com/user-attachments/assets/f2cdec5c-a82a-4fe6-b33c-af410dab75ca" />
 
-<img width="618" height="585" alt="img2" src="https://github.com/user-attachments/assets/ec1f9cfd-4cb3-4870-9ded-cad1c804b691" />
-<img width="653" height="165" alt="img1" src="https://github.com/user-attachments/assets/060c517a-79b9-4680-86c8-4fe163fe3dbc" />
+3. In the Environment Variables window, click "New..." under **User variables**.
+
+<img width="618" height="585" alt="image" src="https://github.com/user-attachments/assets/b249a631-eb6b-41ba-a380-9bb9ac14c0ae" />
+
+4. Name the variable `SDL_LIME_BGFX_RENDERER`, set its value to the backend you want to use (e.g. `opengl`, `d3d12`), and click OK in each window to save it. Restart the game afterwards.
+
+<img width="653" height="165" alt="image" src="https://github.com/user-attachments/assets/1827c8a3-6250-406e-ac55-e645966e5202" />
 
 </details>
 
 **Linux:**
 ```bash
-export LIME_BGFX_PLATFORM=(backend)
+SDL_LIME_BGFX_RENDERER=(backend) ./ShadowEngine
 ```
 
 **macOS:**
 ```zsh
-launchctl setenv LIME_BGFX_PLATFORM (backend)
+launchctl setenv SDL_LIME_BGFX_RENDERER (backend)
 ```

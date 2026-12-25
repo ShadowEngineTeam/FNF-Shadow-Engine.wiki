@@ -10,8 +10,8 @@ These backends can be used:
 - `d3d12` (Windows only)
 - `vulkan` (non-Apple platforms only, default on Linux and Android)
 - `metal` (Apple platforms only, default there)
-- `opengl` (non-Apple platforms only)
-- `opengles` (non-Apple platforms only)
+- `opengl`
+- `opengles`
 - `software` (non-Apple platforms only; renders WARP on Windows, then a CPU Vulkan or OpenGL driver)
 
 Without the variable, the game tries the default first, then `opengl`, `opengles` and `software`.

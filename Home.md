@@ -4,6 +4,9 @@ Welcome to the Shadow Engine Official Wiki!
 ### Q: "I'm using the Downloaded Build, the Engine can't find an specific file!"
 A: Make sure you've put the file inside `mods/`, not `assets/`
 
+### Q: "How do I build the Engine from its source code?"
+A: [Read this.](https://github.com/ShadowEngineTeam/FNF-Shadow-Engine/wiki/Compiling-Shadow-Engine)
+
 ### Q: "How do I make a Custom Character?"
 A: [Read this.](https://github.com/FNF-SE/FNF-Shadow-Engine/wiki/Creating-a-Character)
 

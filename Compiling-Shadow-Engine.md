@@ -96,7 +96,25 @@ haxelib run lime config JAVA_HOME "path/to/jdk"
 haxelib run lime config ANDROID_SETUP true
 ```
 
-# 4. Build
+# 4. Build Lime
+
+Lime is the library that draws the game, plays sound and reads input. Its C++ part doesn't come ready-made, so build it once for each platform:
+
+| Target | Command |
+|---|---|
+| Windows | `haxelib run lime rebuild windows -64 -release` |
+| Linux | `haxelib run lime rebuild linux -64 -release` |
+| macOS | `haxelib run lime rebuild mac -release` |
+| Android | `haxelib run lime rebuild android -ONLY_ARM64 -release` |
+| iOS | `haxelib run lime rebuild ios -release` |
+| iOS simulator | `haxelib run lime rebuild ios -simulator -release` |
+| Web | `haxelib run lime rebuild webassembly -release` |
+
+The architecture must match the one you build the game for: use `-32`, `-arm64` or `-armv7` here too if you do in the next step.
+
+You can add your own options, for example `-D HXCPP_LTO_THIN` (`-D HXCPP_OPTIMIZE_LINK` with Visual Studio) for the extra optimization our own builds use. Building the game never changes the library you made here.
+
+# 5. Build the game
 
 | Target | Command | Where the game ends up |
 |---|---|---|
@@ -136,11 +154,11 @@ git submodule update --init
 haxelib run hmm install
 ```
 
-If Lime's C++ code changed, the next build compiles that part again.
+If Lime was updated, run your command from step 4 again. It only compiles what changed.
 
 # Common problems
 
-**"Source path ... does not exist" or a warning about library versions**
+**A warning about library versions**
 
 Your libraries don't match the source code. Run `haxelib run hmm install`, or `haxelib run hmm reinstall <name>` for the one it names.
 
@@ -148,7 +166,15 @@ Your libraries don't match the source code. Run `haxelib run hmm install`, or `h
 
 The submodules are missing. Run `git submodule update --init`.
 
-**The build stops while compiling Lime on Linux**
+**"Library ... does not exist"**
+
+Lime isn't built for this platform or architecture yet. Go through step 4.
+
+**The game crashes right away after an update**
+
+Lime's library is probably older than its code. Run your command from step 4 again.
+
+**Building Lime stops on Linux**
 
 A library from step 1 is missing. The error names the header it couldn't find.
 

@@ -8,7 +8,7 @@ These backends can be used:
 
 - `d3d11` (Windows only, default on Windows)
 - `d3d12` (Windows only)
-- `vulkan` (non-Apple platforms only, default on Linux and Android)
+- `vulkan` (default on Linux and Android)
 - `metal` (Apple platforms only, default there)
 - `opengl`
 - `opengles`

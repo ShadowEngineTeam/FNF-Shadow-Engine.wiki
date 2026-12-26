@@ -104,7 +104,7 @@ haxelib run lime config ANDROID_SETUP true
 | Linux | `haxelib run lime build linux -D BC` | `export/release/linux/bin` |
 | macOS | `haxelib run lime build mac -D BC` | `export/release/macos/bin` |
 | Android | `haxelib run lime build android -ONLY_ARM64 -D ASTC` | `export/release/android/bin/app/build/outputs/apk/release` |
-| iOS | `haxelib run lime build ios -nosign -D ASTC` | `export/release/ios/build` |
+| iOS | `haxelib run lime build ios -D ASTC` | `export/release/ios/build` |
 | Web | `haxelib run lime build webassembly -D PNG` | `export/release/webassembly/bin` |
 
 Use `test` instead of `build` to also start the game when it's done.
